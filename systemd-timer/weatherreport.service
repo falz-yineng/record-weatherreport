@@ -1,0 +1,12 @@
+[Unit]
+Description=Recording weather report radio
+
+[Service]
+Type=oneshot
+User=falz
+Group=falz
+ExecStart=/usr/bin/sh /home/falz/weatherreport/weatherreport.sh
+
+[Install]
+WantedBy=multi-user.target
+
